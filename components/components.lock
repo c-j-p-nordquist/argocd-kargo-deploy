@@ -12,12 +12,12 @@ components:
     namespace: argocd
     chart:
       repository: ghcr.io/argoproj/argo-helm/argo-cd
-      version: 10.11.6
-      digest: sha256:90f462a0695121f65a71cd053619f80023b4efef6bc211f750ffcaaa1628b5b6
-      created: "2026-10-26T10:28:00Z"
+      version: 10.18.2
+      digest: sha256:0c5a6e307e6826067e18cb79fb0c7fee03338991da80037e8061f9d70c001073
+      created: "2026-11-19T08:36:49Z"
     manifest:
       path: rendered/argo-cd.yaml
-      sha256: 739e9eb5aca609338e416f128f6d2644969ee7cb60d0c0babd718191c3184871
+      sha256: d432ac4c75a53a1a8577bfe2fb9dc27878dea61b10b6b685f26446bd814992da
     images:
       - repository: ecr-public.aws.com/docker/library/redis
         tag: 8.6.4-alpine
@@ -26,11 +26,11 @@ components:
           method: none
           reason: Docker Official Images are not signed with cosign. Pinned by digest only.
       - repository: quay.io/argoproj/argocd
-        tag: v3.5.6
-        digest: sha256:8e5cc5bb008df8a09dba439462e58c94c55b7735888d3ebde0c25fc05e4e5335
+        tag: v3.6.2
+        digest: sha256:bbcc3b6e79c5963439bdc5170f6e20a52365b41878133fac5ce8d6810d2641dc
         verification:
           method: keyless
-          identity: https://github.com/argoproj/argo-cd/.github/workflows/image-reuse.yaml@refs/tags/v3.5.6
+          identity: https://github.com/argoproj/argo-cd/.github/workflows/image-reuse.yaml@refs/tags/v3.6.2
           issuer: https://token.actions.githubusercontent.com
   - name: cert-manager
     purpose: Issues the TLS certificates that Kargo's webhooks need.
@@ -91,64 +91,64 @@ components:
     namespace: kyverno
     chart:
       repository: ghcr.io/kyverno/charts/kyverno
-      version: 3.9.2
-      digest: sha256:83054f30148c3cfc001087c1f5772eda7c7224e9b74b7f0e70c39c9cafe009d1
-      created: "2026-10-21T06:14:31Z"
+      version: 3.10.0
+      digest: sha256:290ff54d4b7d015ce2ffe5be84b60e2db5a59d8c5dcea772a8f6e32475c2eba2
+      created: "2026-11-11T15:14:33Z"
     manifest:
       path: rendered/kyverno.yaml
-      sha256: 1b71d5a9de9255f00acb86bfec219946771d85c4f53db4a177310c3391e341a9
+      sha256: 47f534958345c5df867de06d056f076de1c890cbbb2d24ae5f85d731e00b5310
     images:
       - repository: ghcr.io/kyverno/readiness-checker
-        tag: v1.19.2
-        digest: sha256:02600428e7c956e222f4376413525866ed9fec28e6bcb1222774ce6bf5fc904a
+        tag: v1.20.0
+        digest: sha256:6079a30d75fe7ba868a5a7e5dfa71ee92a3a8bae97adcea1c8cfb1009280ee6c
         verification:
           method: keyless-provenance
           identity: https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_container_slsa3.yml@refs/tags/v2.1.0
           issuer: https://token.actions.githubusercontent.com
           sourceRepository: kyverno/kyverno
       - repository: reg.kyverno.io/kyverno/background-controller
-        tag: v1.19.2
-        digest: sha256:c46e124f21ef8a6bb4b48de57106808b1007edcd5ddd4ff7df5d23b9efa60ce2
+        tag: v1.20.0
+        digest: sha256:c72df38320a48fc9de10f9d23d087a117853bb08207b7f60f6d1e8457fb3ddb7
         verification:
           method: keyless-provenance
           identity: https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_container_slsa3.yml@refs/tags/v2.1.0
           issuer: https://token.actions.githubusercontent.com
           sourceRepository: kyverno/kyverno
       - repository: reg.kyverno.io/kyverno/cleanup-controller
-        tag: v1.19.2
-        digest: sha256:d7340aa7c9315080c3dafa7b765d090ced37353e89e5cd7a3f9ac69e8fb532b2
+        tag: v1.20.0
+        digest: sha256:0f9ce0c203561c52499e871a987ff987371f57385fcafe7af1a01dfd6db1feee
         verification:
           method: keyless-provenance
           identity: https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_container_slsa3.yml@refs/tags/v2.1.0
           issuer: https://token.actions.githubusercontent.com
           sourceRepository: kyverno/kyverno
       - repository: reg.kyverno.io/kyverno/kyverno-cli
-        tag: v1.19.2
-        digest: sha256:322ec5044d600930cb3af0e56dc33154a2d1d1fba58f4cadad3f47be7e78b11c
+        tag: v1.20.0
+        digest: sha256:bd2b8b7c9d550ecf04e0bacaf351adce2f82ce67fd3f291075edcee7f8ab4ab4
         verification:
           method: keyless-provenance
           identity: https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_container_slsa3.yml@refs/tags/v2.1.0
           issuer: https://token.actions.githubusercontent.com
           sourceRepository: kyverno/kyverno
       - repository: reg.kyverno.io/kyverno/kyverno
-        tag: v1.19.2
-        digest: sha256:c8c4dd09e720d2cd7fd24ca73ac28e46651001372f988e0cba3f2f612f04b955
+        tag: v1.20.0
+        digest: sha256:9de49c5416ea536f00a205527197ac048abdf32c5a75d633cd9afff8928f359d
         verification:
           method: keyless-provenance
           identity: https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_container_slsa3.yml@refs/tags/v2.1.0
           issuer: https://token.actions.githubusercontent.com
           sourceRepository: kyverno/kyverno
       - repository: reg.kyverno.io/kyverno/kyvernopre
-        tag: v1.19.2
-        digest: sha256:27f3cc52e628559b56d08363b85316819802086c9808606914f7805a244148f4
+        tag: v1.20.0
+        digest: sha256:339067e083430e0c97007541bef9cfdbac89bee13f7228772c77ae8aead14b8b
         verification:
           method: keyless-provenance
           identity: https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_container_slsa3.yml@refs/tags/v2.1.0
           issuer: https://token.actions.githubusercontent.com
           sourceRepository: kyverno/kyverno
       - repository: reg.kyverno.io/kyverno/reports-controller
-        tag: v1.19.2
-        digest: sha256:5fb6d3e738050dbce84f60ecabaede7665fbe0578d07c1e8c912443b035e79c3
+        tag: v1.20.0
+        digest: sha256:f54e3cc106fadb1a615d0ec11c42f741f51d3580a5f70dfbe7bd7ec58864ef03
         verification:
           method: keyless-provenance
           identity: https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_container_slsa3.yml@refs/tags/v2.1.0
@@ -160,16 +160,16 @@ components:
     namespace: external-secrets
     chart:
       repository: ghcr.io/external-secrets/charts/external-secrets
-      version: 2.14.0
-      digest: sha256:0e3d45f11522f2730ff55deef57bc43e0ff4aadc00bdab5557fa4d354b0c3ab7
-      created: "2026-10-23T16:22:22Z"
+      version: 2.15.0
+      digest: sha256:839666a0c7dd395b4c6bdc616e31b3a839407afbedf33620696578ab6f2268cb
+      created: "2026-11-10T11:18:06Z"
     manifest:
       path: rendered/external-secrets.yaml
-      sha256: 1f6839020321fde59119b658230e562a755e43425df606539c3d2aadf84aa424
+      sha256: db59d82127dc078b1ed417d76ba97e42297f41bffb996008485c2d3f0c7bf75a
     images:
       - repository: ghcr.io/external-secrets/external-secrets
-        tag: v2.14.0
-        digest: sha256:10608eb53e636e744903d5f3657a4d9c44e28d9d9c181b73e07bc7dd2e6884dc
+        tag: v2.15.0
+        digest: sha256:6888f243e5f8f7592c6d7fae2a5547c9e33531441b47b53807b9093b25a00e31
         verification:
           method: keyless
           identity: https://github.com/external-secrets/external-secrets/.github/workflows/release.yml@refs/heads/main
@@ -180,19 +180,19 @@ components:
     namespace: kargo
     chart:
       repository: ghcr.io/akuity/kargo-charts/kargo
-      version: 1.12.5
-      digest: sha256:e0081708e87f6aeeee5ac2658db61282145f2eb862ab84a029a42883edb68018
-      created: "2026-10-27T21:03:33Z"
+      version: 1.12.6
+      digest: sha256:5038bc7b5614f8ca696d7576195a6a7ab0ead1f9dca420ab003ae243f626cafe
+      created: "2026-11-16T23:45:15Z"
     manifest:
       path: rendered/kargo.yaml
-      sha256: 7c98da6201f7a6e775b46698ef7bafcbd290789281c4dc09cdf17c82376c59f3
+      sha256: 9106d6948db4fea7805e341a6273e685069dc6b8b85995199a587b1d8dcbbc9a
     images:
       - repository: ghcr.io/akuity/kargo
-        tag: v1.12.5
-        digest: sha256:9def22333db3c127d9363d6a6dcf9fcca81336d78d7e2bb10988eb5954d52016
+        tag: v1.12.6
+        digest: sha256:2212826176eb1326d75fa8ff31071c441e767233ac7355ef961566affaee873d
         verification:
           method: keyless
-          identity: https://github.com/akuity/kargo/.github/workflows/release.yaml@refs/tags/v1.12.5
+          identity: https://github.com/akuity/kargo/.github/workflows/release.yaml@refs/tags/v1.12.6
           issuer: https://token.actions.githubusercontent.com
   - name: argo-rollouts
     purpose: Runs analysis checks for Kargo stages. Only installed when asked for.
@@ -200,17 +200,17 @@ components:
     namespace: argo-rollouts
     chart:
       repository: ghcr.io/argoproj/argo-helm/argo-rollouts
-      version: 2.43.8
-      digest: sha256:09afe23380ec7f804221fb31471e0225cd6328586df2cff4da6093da62aab1ed
-      created: "2026-10-16T16:25:56Z"
+      version: 2.43.12
+      digest: sha256:87de4bac1be47355a92f388467ec7651e179e26177c103925d5e0245d46ead12
+      created: "2026-11-09T13:30:45Z"
     manifest:
       path: rendered/argo-rollouts.yaml
-      sha256: 15d03059116bdaaae2e3b024a5e8cf5ca8872dd638b38075878a5584f9bf21dc
+      sha256: ac6b0d057c2640d2a57379424482b142f9dea1e376d22740c50415f2d404d49b
     images:
       - repository: quay.io/argoproj/argo-rollouts
-        tag: v1.10.1
-        digest: sha256:fbcc4cf0a29da25d86230992b1dfdeadf30b6f1baa74ea7c9c98e3e580769396
+        tag: v1.10.2
+        digest: sha256:2a395642ea411ae7b09274a560c3934b16134dfe36f5ffaaa6054c8a21a2eecf
         verification:
           method: keyless
-          identity: https://github.com/argoproj/argo-rollouts/.github/workflows/image-reuse.yaml@refs/tags/v1.10.1
+          identity: https://github.com/argoproj/argo-rollouts/.github/workflows/image-reuse.yaml@refs/tags/v1.10.2
           issuer: https://token.actions.githubusercontent.com

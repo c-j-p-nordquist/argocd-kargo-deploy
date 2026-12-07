@@ -24,7 +24,7 @@ components:
       - dex.enabled=false
       - configs.cm.admin\.enabled=false
     chart: ghcr.io/argoproj/argo-helm/argo-cd
-    version: 10.11.6
+    version: 10.18.2
     signers:
       - images: quay.io/argoproj/argocd
         method: keyless
@@ -50,7 +50,7 @@ components:
   - name: kyverno
     purpose: Enforces admission policy and verifies image signatures.
     chart: ghcr.io/kyverno/charts/kyverno
-    version: 3.9.2
+    version: 3.10.0
     signers:
       # Kyverno publishes signed SLSA provenance instead of image signatures.
       # The signer is the SLSA generator; sourceRepository ties it to Kyverno.
@@ -68,7 +68,7 @@ components:
   - name: external-secrets
     purpose: Delivers secrets from the chosen backend, so none are stored in Git.
     chart: ghcr.io/external-secrets/charts/external-secrets
-    version: 2.14.0
+    version: 2.15.0
     signers:
       - images: ghcr.io/external-secrets/external-secrets
         method: keyless
@@ -78,7 +78,7 @@ components:
   - name: kargo
     purpose: Promotes changes from stage to stage, with Git as the record.
     chart: ghcr.io/akuity/kargo-charts/kargo
-    version: 1.12.5
+    version: 1.12.6
     # Sign-in is SSO only, so the built-in admin account is never created.
     set:
       - api.adminAccount.enabled=false
@@ -92,7 +92,7 @@ components:
     purpose: Runs analysis checks for Kargo stages. Only installed when asked for.
     optional: true
     chart: ghcr.io/argoproj/argo-helm/argo-rollouts
-    version: 2.43.8
+    version: 2.43.12
     signers:
       - images: quay.io/argoproj/argo-rollouts
         method: keyless

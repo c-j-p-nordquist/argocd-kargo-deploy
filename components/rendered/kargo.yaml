@@ -5,10 +5,10 @@ kind: Namespace
 metadata:
   name: "kargo-shared-resources"
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
   
 
@@ -19,10 +19,10 @@ kind: Namespace
 metadata:
   name: "kargo-system-resources"
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
   
 
@@ -34,10 +34,10 @@ metadata:
   name: kargo-api
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: api
 
@@ -49,10 +49,10 @@ metadata:
   name: kargo-controller
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: controller
     
@@ -65,10 +65,10 @@ metadata:
   name: kargo-external-webhooks-server
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: external-webhooks-server
 
@@ -80,10 +80,10 @@ metadata:
   name: kargo-garbage-collector
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: garbage-collector
 
@@ -95,10 +95,10 @@ metadata:
   name: kargo-webhooks-server
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: kubernetes-webhooks-server
 
@@ -110,10 +110,10 @@ metadata:
   name: kargo-management-controller
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: management-controller
 
@@ -125,10 +125,10 @@ metadata:
   name: kargo-admin
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     rbac.kargo.akuity.io/system-role: "true"
 
@@ -140,10 +140,10 @@ metadata:
   name: kargo-project-creator
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     rbac.kargo.akuity.io/system-role: "true"
 
@@ -155,10 +155,10 @@ metadata:
   name: kargo-user
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     rbac.kargo.akuity.io/system-role: "true"
 
@@ -170,10 +170,10 @@ metadata:
   name: kargo-viewer
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     rbac.kargo.akuity.io/system-role: "true"
 
@@ -186,10 +186,10 @@ metadata:
   name: kargo-api
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: api
   
@@ -203,10 +203,10 @@ metadata:
   name: kargo-api
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: api
   
@@ -231,10 +231,10 @@ metadata:
   name: kargo-controller
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: controller
     
@@ -279,10 +279,10 @@ metadata:
   name: kargo-external-webhooks-server
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: external-webhooks-server
   
@@ -304,10 +304,10 @@ metadata:
   name: kargo-garbage-collector
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: garbage-collector
   
@@ -328,10 +328,10 @@ metadata:
   name: kargo-webhooks-server
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: kubernetes-webhooks-server
   
@@ -352,10 +352,10 @@ metadata:
   name: kargo-management-controller
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: management-controller
   
@@ -8245,10 +8245,10 @@ kind: ClusterRole
 metadata:
   name: kargo-api
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: api
   
@@ -8380,10 +8380,10 @@ kind: ClusterRole
 metadata:
   name: kargo-api-rollouts
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: api
   
@@ -8408,10 +8408,10 @@ kind: ClusterRole
 metadata:
   name: kargo-project-admin
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
   
 rules:
@@ -8452,10 +8452,10 @@ kind: ClusterRole
 metadata:
   name: kargo-project-secrets-reader
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
   
 rules:
@@ -8475,10 +8475,10 @@ kind: ClusterRole
 metadata:
   name: kargo-controller
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: controller
   
@@ -8569,10 +8569,10 @@ kind: ClusterRole
 metadata:
   name: kargo-controller-read-secrets
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: controller
   
@@ -8593,10 +8593,10 @@ kind: ClusterRole
 metadata:
   name: kargo-controller-rollouts
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: controller
   
@@ -8636,10 +8636,10 @@ kind: ClusterRole
 metadata:
   name: kargo-controller-argocd
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: controller
     
@@ -8662,10 +8662,10 @@ kind: ClusterRole
 metadata:
   name: kargo-external-webhooks-server
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: external-webhooks-server
   
@@ -8705,10 +8705,10 @@ kind: ClusterRole
 metadata:
   name: kargo-garbage-collector
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: garbage-collector
   
@@ -8757,10 +8757,10 @@ kind: ClusterRole
 metadata:
   name: kargo-webhooks-server
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: kubernetes-webhooks-server
   
@@ -8839,10 +8839,10 @@ kind: ClusterRole
 metadata:
   name: kargo-webhooks-server-ns-controller
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: kubernetes-webhooks-server
   
@@ -8867,10 +8867,10 @@ kind: ClusterRole
 metadata:
   name: kargo-webhooks-server-generic-gc
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: kubernetes-webhooks-server
   
@@ -8889,10 +8889,10 @@ kind: ClusterRole
 metadata:
   name: kargo-management-controller
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: management-controller
   
@@ -8971,10 +8971,10 @@ kind: ClusterRole
 metadata:
   name: kargo-admin
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
   
 rules:
@@ -9066,10 +9066,10 @@ kind: ClusterRole
 metadata:
   name: kargo-project-creator
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
   
 rules:
@@ -9115,10 +9115,10 @@ kind: ClusterRole
 metadata:
   name: kargo-user
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
   
 rules:
@@ -9156,10 +9156,10 @@ kind: ClusterRole
 metadata:
   name: kargo-viewer
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
   
 rules:
@@ -9218,10 +9218,10 @@ kind: ClusterRoleBinding
 metadata:
   name: kargo-api
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: api
   
@@ -9241,10 +9241,10 @@ kind: ClusterRoleBinding
 metadata:
   name: kargo-api-rollouts
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: api
   
@@ -9264,10 +9264,10 @@ kind: ClusterRoleBinding
 metadata:
   name: kargo-controller
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: controller
     
@@ -9288,10 +9288,10 @@ kind: ClusterRoleBinding
 metadata:
   name: kargo-controller-rollouts
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: controller
     
@@ -9312,10 +9312,10 @@ kind: ClusterRoleBinding
 metadata:
   name: kargo-controller-argocd
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: controller
     
@@ -9336,10 +9336,10 @@ kind: ClusterRoleBinding
 metadata:
   name: kargo-external-webhooks-server
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: external-webhooks-server
   
@@ -9359,10 +9359,10 @@ kind: ClusterRoleBinding
 metadata:
   name: kargo-garbage-collector
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: garbage-collector
   
@@ -9382,10 +9382,10 @@ kind: ClusterRoleBinding
 metadata:
   name: kargo-webhooks-server
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: kubernetes-webhooks-server
   
@@ -9405,10 +9405,10 @@ kind: ClusterRoleBinding
 metadata:
   name: kargo-webhooks-server-ns-controller
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: kubernetes-webhooks-server
   
@@ -9428,10 +9428,10 @@ kind: ClusterRoleBinding
 metadata:
   name: kargo-webhooks-server-generic-gc
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: kubernetes-webhooks-server
   
@@ -9451,10 +9451,10 @@ kind: ClusterRoleBinding
 metadata:
   name: kargo-management-controller
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: management-controller
   
@@ -9474,10 +9474,10 @@ kind: ClusterRoleBinding
 metadata:
   name: kargo-admin
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
   
 roleRef:
@@ -9496,10 +9496,10 @@ kind: ClusterRoleBinding
 metadata:
   name: kargo-project-creator
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
   
 roleRef:
@@ -9518,10 +9518,10 @@ kind: ClusterRoleBinding
 metadata:
   name: kargo-user
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
   
 roleRef:
@@ -9540,10 +9540,10 @@ kind: ClusterRoleBinding
 metadata:
   name: kargo-viewer
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
   
 roleRef:
@@ -9563,10 +9563,10 @@ metadata:
   name: kargo-api
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
   
 rules:
@@ -9593,10 +9593,10 @@ metadata:
   name: kargo-controller
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: controller
   
@@ -9620,10 +9620,10 @@ metadata:
   name: kargo-shared-resources-reader
   namespace: kargo-shared-resources
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
   
 rules:
@@ -9644,10 +9644,10 @@ metadata:
   name: kargo-shared-resources-admin
   namespace: kargo-shared-resources
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
   
 rules:
@@ -9673,10 +9673,10 @@ metadata:
   name: kargo-shared-resources-controller-reader
   namespace: kargo-shared-resources
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
   
 rules:
@@ -9698,10 +9698,10 @@ metadata:
   name: kargo-system-resources-reader
   namespace: kargo-system-resources
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
   
 rules:
@@ -9722,10 +9722,10 @@ metadata:
   name: kargo-system-resources-admin
   namespace: kargo-system-resources
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
   
 rules:
@@ -9744,10 +9744,10 @@ metadata:
   name: kargo-admin
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
   
 rules:
@@ -9766,10 +9766,10 @@ metadata:
   name: kargo-api
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
   
 roleRef:
@@ -9789,10 +9789,10 @@ metadata:
   name: kargo-controller
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: controller
     
@@ -9814,10 +9814,10 @@ metadata:
   name: kargo-shared-resources-reader
   namespace: kargo-shared-resources
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
   
 roleRef:
@@ -9843,10 +9843,10 @@ metadata:
   name: kargo-shared-resources-admin
   namespace: kargo-shared-resources
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
   
 roleRef:
@@ -9869,10 +9869,10 @@ metadata:
   name: kargo-controller-shared-resources-reader
   namespace: kargo-shared-resources
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: controller
     
@@ -9894,10 +9894,10 @@ metadata:
   name: kargo-system-resources-reader
   namespace: kargo-system-resources
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
   
 roleRef:
@@ -9917,10 +9917,10 @@ metadata:
   name: kargo-system-resources-admin
   namespace: kargo-system-resources
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
   
 roleRef:
@@ -9943,10 +9943,10 @@ metadata:
   name: kargo-controller-system-resources-reader
   namespace: kargo-system-resources
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: controller
     
@@ -9968,10 +9968,10 @@ metadata:
   name: kargo-admin
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
   
 roleRef:
@@ -9991,10 +9991,10 @@ metadata:
   name: kargo-api
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: api
   
@@ -10018,10 +10018,10 @@ metadata:
   name: kargo-external-webhooks-server
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: external-webhooks-server
   
@@ -10044,10 +10044,10 @@ metadata:
   name: kargo-webhooks-server
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: kubernetes-webhooks-server
   
@@ -10070,10 +10070,10 @@ metadata:
   name: kargo-api
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: api
   
@@ -10090,10 +10090,10 @@ spec:
   template:
     metadata:
       labels:
-        helm.sh/chart: kargo-1.12.5
+        helm.sh/chart: kargo-1.12.6
         app.kubernetes.io/name: kargo
         app.kubernetes.io/instance: kargo
-        app.kubernetes.io/version: "v1.12.5"
+        app.kubernetes.io/version: "v1.12.6"
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/component: api
       annotations:
@@ -10103,7 +10103,7 @@ spec:
       serviceAccountName: kargo-api
       containers:
       - name: api
-        image: ghcr.io/akuity/kargo:v1.12.5@sha256:9def22333db3c127d9363d6a6dcf9fcca81336d78d7e2bb10988eb5954d52016
+        image: ghcr.io/akuity/kargo:v1.12.6@sha256:2212826176eb1326d75fa8ff31071c441e767233ac7355ef961566affaee873d
         imagePullPolicy: IfNotPresent
         command: ["/usr/local/bin/kargo", "api"]
         env:
@@ -10172,10 +10172,10 @@ metadata:
   name: kargo-controller
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: controller
     
@@ -10194,10 +10194,10 @@ spec:
   template:
     metadata:
       labels:
-        helm.sh/chart: kargo-1.12.5
+        helm.sh/chart: kargo-1.12.6
         app.kubernetes.io/name: kargo
         app.kubernetes.io/instance: kargo
-        app.kubernetes.io/version: "v1.12.5"
+        app.kubernetes.io/version: "v1.12.6"
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/component: controller
         
@@ -10207,7 +10207,7 @@ spec:
       serviceAccountName: kargo-controller
       containers:
       - name: controller
-        image: ghcr.io/akuity/kargo:v1.12.5@sha256:9def22333db3c127d9363d6a6dcf9fcca81336d78d7e2bb10988eb5954d52016
+        image: ghcr.io/akuity/kargo:v1.12.6@sha256:2212826176eb1326d75fa8ff31071c441e767233ac7355ef961566affaee873d
         imagePullPolicy: IfNotPresent
         command: ["/sbin/tini", "--", "/usr/local/bin/kargo"]
         args: ["controller"]
@@ -10244,10 +10244,10 @@ metadata:
   name: kargo-external-webhooks-server
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: external-webhooks-server
   
@@ -10264,10 +10264,10 @@ spec:
   template:
     metadata:
       labels:
-        helm.sh/chart: kargo-1.12.5
+        helm.sh/chart: kargo-1.12.6
         app.kubernetes.io/name: kargo
         app.kubernetes.io/instance: kargo
-        app.kubernetes.io/version: "v1.12.5"
+        app.kubernetes.io/version: "v1.12.6"
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/component: external-webhooks-server
       annotations:
@@ -10276,7 +10276,7 @@ spec:
       serviceAccountName: kargo-external-webhooks-server
       containers:
       - name: webhooks-server
-        image: ghcr.io/akuity/kargo:v1.12.5@sha256:9def22333db3c127d9363d6a6dcf9fcca81336d78d7e2bb10988eb5954d52016
+        image: ghcr.io/akuity/kargo:v1.12.6@sha256:2212826176eb1326d75fa8ff31071c441e767233ac7355ef961566affaee873d
         imagePullPolicy: IfNotPresent
         command: ["/sbin/tini", "--", "/usr/local/bin/kargo"]
         args: ["external-webhooks-server"]
@@ -10344,10 +10344,10 @@ metadata:
   name: kargo-webhooks-server
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: kubernetes-webhooks-server
   
@@ -10364,10 +10364,10 @@ spec:
   template:
     metadata:
       labels:
-        helm.sh/chart: kargo-1.12.5
+        helm.sh/chart: kargo-1.12.6
         app.kubernetes.io/name: kargo
         app.kubernetes.io/instance: kargo
-        app.kubernetes.io/version: "v1.12.5"
+        app.kubernetes.io/version: "v1.12.6"
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/component: kubernetes-webhooks-server
       annotations:
@@ -10376,7 +10376,7 @@ spec:
       serviceAccountName: kargo-webhooks-server
       containers:
       - name: webhooks-server
-        image: ghcr.io/akuity/kargo:v1.12.5@sha256:9def22333db3c127d9363d6a6dcf9fcca81336d78d7e2bb10988eb5954d52016
+        image: ghcr.io/akuity/kargo:v1.12.6@sha256:2212826176eb1326d75fa8ff31071c441e767233ac7355ef961566affaee873d
         imagePullPolicy: IfNotPresent
         command: ["/sbin/tini", "--", "/usr/local/bin/kargo"]
         args: ["kubernetes-webhooks-server"]
@@ -10420,10 +10420,10 @@ metadata:
   name: kargo-management-controller
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: management-controller
   
@@ -10440,10 +10440,10 @@ spec:
   template:
     metadata:
       labels:
-        helm.sh/chart: kargo-1.12.5
+        helm.sh/chart: kargo-1.12.6
         app.kubernetes.io/name: kargo
         app.kubernetes.io/instance: kargo
-        app.kubernetes.io/version: "v1.12.5"
+        app.kubernetes.io/version: "v1.12.6"
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/component: management-controller
       annotations:
@@ -10452,7 +10452,7 @@ spec:
       serviceAccountName: kargo-management-controller
       containers:
       - name: management-controller
-        image: ghcr.io/akuity/kargo:v1.12.5@sha256:9def22333db3c127d9363d6a6dcf9fcca81336d78d7e2bb10988eb5954d52016
+        image: ghcr.io/akuity/kargo:v1.12.6@sha256:2212826176eb1326d75fa8ff31071c441e767233ac7355ef961566affaee873d
         imagePullPolicy: IfNotPresent
         command: ["/sbin/tini", "--", "/usr/local/bin/kargo"]
         args: ["management-controller"]
@@ -10483,10 +10483,10 @@ metadata:
   name: kargo-garbage-collector
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: garbage-collector
   
@@ -10498,10 +10498,10 @@ spec:
   jobTemplate:
     metadata:
       labels:
-        helm.sh/chart: kargo-1.12.5
+        helm.sh/chart: kargo-1.12.6
         app.kubernetes.io/name: kargo
         app.kubernetes.io/instance: kargo
-        app.kubernetes.io/version: "v1.12.5"
+        app.kubernetes.io/version: "v1.12.6"
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/component: garbage-collector
       annotations:
@@ -10510,10 +10510,10 @@ spec:
       template:
         metadata:
           labels:
-            helm.sh/chart: kargo-1.12.5
+            helm.sh/chart: kargo-1.12.6
             app.kubernetes.io/name: kargo
             app.kubernetes.io/instance: kargo
-            app.kubernetes.io/version: "v1.12.5"
+            app.kubernetes.io/version: "v1.12.6"
             app.kubernetes.io/managed-by: Helm
             app.kubernetes.io/component: garbage-collector
           annotations:
@@ -10522,7 +10522,7 @@ spec:
           serviceAccountName: kargo-garbage-collector
           containers:
           - name: garbage-collector
-            image: ghcr.io/akuity/kargo:v1.12.5@sha256:9def22333db3c127d9363d6a6dcf9fcca81336d78d7e2bb10988eb5954d52016
+            image: ghcr.io/akuity/kargo:v1.12.6@sha256:2212826176eb1326d75fa8ff31071c441e767233ac7355ef961566affaee873d
             imagePullPolicy: IfNotPresent
             command: ["/sbin/tini", "--", "/usr/local/bin/kargo"]
             args: ["garbage-collector"]
@@ -10553,10 +10553,10 @@ kind: MutatingWebhookConfiguration
 metadata:
   name: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: kubernetes-webhooks-server
   annotations:
@@ -10630,10 +10630,10 @@ kind: ValidatingWebhookConfiguration
 metadata:
   name: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: kubernetes-webhooks-server
   annotations:
@@ -10844,10 +10844,10 @@ metadata:
   name: kargo-api
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: api
   
@@ -10868,10 +10868,10 @@ metadata:
   name: kargo-external-webhooks-server
   namespace: kargo
   labels:
-    helm.sh/chart: kargo-1.12.5
+    helm.sh/chart: kargo-1.12.6
     app.kubernetes.io/name: kargo
     app.kubernetes.io/instance: kargo
-    app.kubernetes.io/version: "v1.12.5"
+    app.kubernetes.io/version: "v1.12.6"
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/component: external-webhooks-server
   
